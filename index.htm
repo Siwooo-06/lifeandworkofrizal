@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Historical Diorama Showcase</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(
+        135deg,
+        #3e2723,
+        #5d4037,
+        #8d6e63,
+        #d7ccc8
+    );
+    color: #f5f5dc;
+}
+
+/* HEADER WITH BACKGROUND IMAGE */
+header {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+
+    background: url('background.jpg') center/cover no-repeat;
+    background-attachment: fixed; /* Parallax effect */
+    position: relative;
+}
+
+/* Dark overlay */
+header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+header div {
+    position: relative;
+    z-index: 1;
+    animation: fadeIn 2s ease-in-out;
+}
+
+header h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+    color: #d4af37;
+}
+
+header p {
+    font-size: 20px;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+/* SECTIONS */
+section {
+    padding: 50px 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* CONTENT BOX */
+.section-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    background: rgba(255, 248, 220, 0.08);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    animation: slideUp 1.5s ease-in-out;
+    text-align: justify;
+    text-indent: 10%;
+}
+
+.section-container img {
+    width: 400px;
+    border-radius: 15px;
+    transition: transform 0.6s ease;
+}
+
+.section-container img:hover {
+    transform: scale(1.08);
+}
+
+.text {
+    max-width: 500px;
+}
+
+.text h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+    color: #d4af37;
+}
+
+.text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Alternate layout */
+.reverse {
+    flex-direction: row-reverse;
+}
+
+/* TEAM SECTION */
+.team-section {
+    flex-direction: column;
+    text-align: center;
+}
+
+.team-title {
+    font-size: 40px;
+    margin-bottom: 40px;
+    color: #d4af37;
+}
+
+.team-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.team-card {
+    background: rgba(78, 63, 1, 0.08);
+    padding: 30px;
+    border-radius: 15px;
+    width: 250px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border: 1px solid rgba(145, 118, 29, 0.982);
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+.team-card h3 {
+    margin-bottom: 10px;
+    color: #5f4900;
+}
+
+.team-card p {
+    font-size: 15px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideUp {
+    from {transform: translateY(80px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .section-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .reverse {
+        flex-direction: column;
+    }
+
+    .section-container img {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- INTRODUCTION -->
+<header>
+    <div>
+        <h1>Nineteenth Century Rizal's Context</h1>
+        <p>
+            This website presents a collection of historical dioramas
+            that depict significant moments in Philippine history.
+            Each scene captures emotion, sacrifice, and patriotism.
+        </p>
+    </div>
+</header>
+
+<!-- EXECUTION OF GOMBURZA -->
+<section>
+    <div class="section-container">
+        <img src="gomburza.png" alt="Execution of Gomburza">
+        <div class="text">
+            <h2>Execution of Gomburza</h2>
+            <p>
+                One hundred and fifty-two years ago, on February 17, 1872, three Filipino diocesan priests Mariano Gomez, Jose Burgos,
+                and Jacinto Zamora, collectively known as Gomburza, were executed by garrote vil at Bagumbayan, now Rizal Park. They
+                were accused by Spanish colonial authorities of treason and sedition for their alleged involvement in the Cavite
+                Mutiny of January 20, 1872, despite the absence of solid evidence. Their pleas for a fair trial were ignored when
+                the military tribunal refused to hear their defense and swiftly sentenced them to death under the orders of Governor
+                General Rafael Izquierdo. The Spanish authorities strongly opposed Gomburza for leading the secularization movement 
+                and for demanding equal rights for Filipino priests against Spanish friars. Their public execution, later known as
+                the Terror of 1872, was intended to suppress reformist movements but instead awakened Filipino nationalism and
+                helped inspire the Philippine Revolution of 1896 to 1898.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- RIZAL ATENEO DAYS -->
+<section>
+    <div class="section-container reverse">
+        <img src="ateneo.png" alt="Rizal Ateneo Days">
+        <div class="text">
+            <h2>Rizal’s Ateneo Days</h2>
+            <p>
+                Rizal arrived in Manila in 1872, just months after the execution of Fathers Burgos, Gómez, and Zamora. The atmosphere in the city was tense.
+                Political suspicion ran high, and Filipinos faced tighter scrutiny from colonial authorities. These circumstances left an impression on
+                young Rizal, especially because his older brother Paciano had been connected to the Burgos circle. <br><br>
+                Jose together with his brother went to Manila to grant his wish of enrolling Jose in San Juan de Letran. Jose Rizal took the entrance
+                examination and passed them with flying colors, then he went back to Calamba to stay for a while only to find out that his father
+                wants him to go to Ateneo instead of San Juan De Letran. This redirection would prove significant, as the Jesuit system emphasized
+                discipline, character formation, and a holistic approach to education that resonated with Rizal’s personality. <br><br>
+                At first, the Jesuits hesitated to admit him. He was physically small, shy, and had arrived late in the enrollment period. Yet his determination and his family’s good reputation helped him secure a place. From that moment, Rizal committed himself to excelling. 
+                The Ateneo divided students into two groups: <br><br>
+                Roman Empire (Boarders) <br> <br>
+                Carthaginian (Non-Boarders) <br><br>
+                Rizal belongs to Carthaginian. Each of these empires had its ranks. First is the emperor, tribune, decorion, centurion and lastly
+                is the standard bearer. The higher your rank the higher the respect you will receive.  After only a few weeks at Ateneo, Rizal
+                was already in the emperor rank. That’s how diligent he was in studying during that time. In his student memoirs, Rizal wrote
+                Father Sanchez in glowing terms, showing his affection and gratitude, that’s why he described his Jesuits professor as “Model
+                of uprightness, earnestness and love for the advancement of his pupils.”.  Basically, Ateneo gave Rizal both the intellectual
+                challenge and moral grounding, making his time in Ateneo one of the most enjoyable and formative periods of his education.
+
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- DONA LOLAY 50KM WALK -->
+<section>
+    <div class="section-container">
+        <img src="dona.png" alt="Doña Lolay 50km Walk">
+        <div class="text">
+            <h2>Doña Lolay’s 50km Walk</h2>
+            <p>
+                Teodora Morales Alonzo Realonda de Rizal y Quintos (9 November 1827 Megan Meisik, Tondo, Manila) was a bright, strict and
+                loving mother of a Philippine national hero, Jose Rizal, who was also her first teacher. Her immense power influenced his
+                morals, learning, and his subsequent choice to be a doctor. She was born in a respectable and well-educated family, and
+                had studied in Colegio de Santa Rosa in Manila and at the age of twenty married Francisco Mercado of Biñan, Laguna. With
+                each other they had eleven children and a farm based household in Calamba. <br><br>
+
+                As a result of the increasing popularity of her son as a critic of Spanish colonial rule, Teodora herself became a victim of
+                persecution by the Spanish government, which caused her unfair imprisonment in 1872 and in other years. Among the most
+                graphic reports of her distress is that of the forcible march to the prison at Santa Cruz, Laguna, which is said to
+                have been a punishing journey of some 50 kilometers; but there are also reports which imply that it was only some
+                16 kilometers, between Biñan and Calamba. Be it precise measurements or not, this is a bitter march symbolising 
+                injustice that she had to suffer and her strength, her endurance, and resilience in the face of colonial oppression- a
+                 quality that has significantly shook the life and principles of Rizal.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- TEAM MEMBERS -->
+<section class="team-section">
+    <h2 class="team-title">Our Team</h2>
+    <div class="team-container">
+
+        <div class="team-card">
+            <h3>Jelone Buensuceso</h3>
+            <p>Project Leader</p>
+        </div>
+
+        <div class="team-card">
+            <h3>Jerome Butiong</h3>
+            <p>Head Designer</p>
+        </div>
+
+        <div class="team-card">
+            <h3>Eliser Dale D. Bugay</h3>
+            <p>Co-Designer</p>
+        </div>
+
+        <div class="team-card">
+            <h3>Kurt Pituc</h3>
+            <p>Props</p>
+        </div>
+
+        <div class="team-card"> 
+            <h3>Robb Butalid</h3>
+            <p>Researcher</p>
+        </div>
+
+        <div class="team-card">
+            <h3>Gretel Bornolia</h3>
+            <p>Researcher</p>
+        </div>
+
+        <div class="team-card">
+            <h3>Jeryy Jr. Bondoc</h3>
+            <p>Researcher</p>
+        </div>
+
+        
+
+    </div>
+</section>
+
+</body>
+</html>
